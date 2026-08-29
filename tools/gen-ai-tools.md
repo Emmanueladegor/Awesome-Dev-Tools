@@ -54,6 +54,10 @@ Here are **relevant resources** for exploring Generative AI, from code-generatio
     - **Website**: [https://www.deepseek.com/](https://www.deepseek.com/)
     - **Description**: Deepseek R1 is an advanced, AI-powered search platform designed to rapidly extract actionable insights from vast and complex datasets. Leveraging state-of-the-art deep learning algorithms, it delivers precise and relevant results while streamlining data exploration for businesses and researchers alike. 
 
+13. **Agent QA**
+    - **Website**: [https://github.com/vostride/agent-qa](https://github.com/vostride/agent-qa)
+    - **Description**: A framework for authoring and running natural-language regression tests for web, Android, and iOS applications with deterministic checks, optional LLM-based grading, and reviewable run evidence.
+
 # Prototyping AI Softwares
 
 ## Chatbase
