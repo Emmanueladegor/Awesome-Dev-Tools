@@ -41,6 +41,10 @@ A list of **tools and resources** for SharePoint and SPFx (SharePoint Framework)
 10. **SPFx React Controls & Property Controls**  
     - **Website**: [https://pnp.github.io/sp-dev-fx-controls-react/](https://pnp.github.io/sp-dev-fx-controls-react/)  
     - **Description**: Reusable React controls that simplify building modern SPFx solutions with best practices and consistent design.
+
+11. **SP Permission Analyzer**  
+    - **Website**: [https://github.com/a-kazemi/sp-permission-analyzer](https://github.com/a-kazemi/sp-permission-analyzer)  
+    - **Description**: A read-only CLI for SharePoint Server on-premises that explains why a user has access to a site and audits a site collection for broken inheritance, orphaned SIDs, and over-broad grants. MIT licensed, Node 18+, no telemetry.
       
 
 # SharePoint Migration Tools
