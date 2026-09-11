@@ -54,6 +54,10 @@ Here are **relevant resources** for exploring Generative AI, from code-generatio
     - **Website**: [https://www.deepseek.com/](https://www.deepseek.com/)
     - **Description**: Deepseek R1 is an advanced, AI-powered search platform designed to rapidly extract actionable insights from vast and complex datasets. Leveraging state-of-the-art deep learning algorithms, it delivers precise and relevant results while streamlining data exploration for businesses and researchers alike. 
 
+13. **Codex Quota Overlay**
+    - **Website**: [https://github.com/cpys/codex-quota-overlay](https://github.com/cpys/codex-quota-overlay)
+    - **Description**: An independent MIT-licensed Windows utility that keeps current Codex Desktop limits beside the conversation title and opens a local Quota Center with pace, forecast, history, and activity views. It reads documented local Codex App Server rate-limit and usage data without an API key or browser cookies.
+
 # Prototyping AI Softwares
 
 ## Chatbase
